@@ -1,2 +1,2 @@
 This is a new line.
-first change for soft reset.
+first change for soft reset.This change was made on branch b1.
